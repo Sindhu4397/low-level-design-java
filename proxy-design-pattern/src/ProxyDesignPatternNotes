@@ -1,0 +1,11 @@
+When we are sending a request to real object from client the request can be processed through proxy.
+Uses:
+1. to block certain websites and access only certain websites.
+2. caching:
+3. Preprocessing and postprocessing. like before the call happens from client to real object, if we want to log it
+before the call and after the call, we can do it during preprocessing and postprocessing.
+Spring boot internally creates bean proxy.
+
+Access Restriction, Caching and PreProcessing and PostProcessing - proxy is the best design pattern.
+
+
